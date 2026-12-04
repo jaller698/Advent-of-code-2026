@@ -1,0 +1,5 @@
+/target
+
+# Puzzle inputs (example + real) are not to be shared publicly
+**/input/
+*.txt
